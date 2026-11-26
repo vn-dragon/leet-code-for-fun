@@ -2,16 +2,17 @@
 
 A personal collection of LeetCode solutions written in **Go** and **Python**, created just for the fun of it.
 
-**153 problems**, each solved in both languages, grouped by the technique it teaches.
+**170 problems**, each solved in both languages, grouped by the technique it teaches.
 
 ## Topics Covered
 
 | Topic | Solved | What it covers |
 |---|---|---|
 | [Arrays](#arrays) | 33 | Hashing, prefix sums, two pointers, greedy scans and string manipulation. |
-| [Backtracking](#backtracking) | 10 | Subsets, permutations, combinations, grid search and partitioning. |
+| [Backtracking](#backtracking) | 12 | Subsets, permutations, combinations, grid search and partitioning. |
 | [Binary Search](#binary-search) | 32 | Classic search on sorted input plus binary search on the answer space. |
 | [Binary Tree](#binary-tree) | 29 | Traversals, recursion on subtrees, BST properties and tree construction. |
+| [Graph](#graph) | 15 | BFS/DFS on grids and adjacency lists, flood fill, connected components and multi-source traversal. |
 | [Linked List](#linked-list) | 28 | Pointer surgery, fast/slow pointers, dummy heads and cache design. |
 | [Sliding Window](#sliding-window) | 16 | Fixed and variable windows, at-most-K counting, monotonic deques. |
 | [Stack](#stack) | 5 | Monotonic stacks, matching pairs and stack-backed data structures. |
@@ -24,6 +25,7 @@ daily/
 ├── Backtracking/
 ├── Binary Search/
 ├── Binary Tree/
+├── Graph/
 ├── Linked List/
 ├── Sliding Window/
 └── Stack/
@@ -92,15 +94,17 @@ straight into the LeetCode editor, or import it into a scratch file to run it lo
 ### Backtracking
 
 <details>
-<summary>10 problems</summary>
+<summary>12 problems</summary>
 
 | # | Problem | Solutions |
 |---|---|---|
+| 17 | Letter combinations of a phone number | [Go](daily/Backtracking/17-Letter-combinations-of-a-phone-number.go) · [Python](daily/Backtracking/17-Letter-combinations-of-a-phone-number.py) |
 | 22 | Generate parentheses | [Go](daily/Backtracking/22-Generate-parentheses.go) · [Python](daily/Backtracking/22-Generate-parentheses.py) |
 | 39 | Combination sum | [Go](daily/Backtracking/39-Combination-sum.go) · [Python](daily/Backtracking/39-Combination-sum.py) |
 | 40 | Combination sum ii | [Go](daily/Backtracking/40-Combination-sum-ii.go) · [Python](daily/Backtracking/40-Combination-sum-ii.py) |
 | 46 | Permutations | [Go](daily/Backtracking/46-Permutations.go) · [Python](daily/Backtracking/46-Permutations.py) |
 | 47 | Permutations ii | [Go](daily/Backtracking/47-Permutations-ii.go) · [Python](daily/Backtracking/47-Permutations-ii.py) |
+| 51 | N queens | [Go](daily/Backtracking/51-N-queens.go) · [Python](daily/Backtracking/51-N-queens.py) |
 | 77 | Combinations | [Go](daily/Backtracking/77-Combinations.go) · [Python](daily/Backtracking/77-Combinations.py) |
 | 78 | Subsets | [Go](daily/Backtracking/78-Subsets.go) · [Python](daily/Backtracking/78-Subsets.py) |
 | 79 | Word search | [Go](daily/Backtracking/79-Word-search.go) · [Python](daily/Backtracking/79-Word-search.py) |
@@ -187,6 +191,31 @@ straight into the LeetCode editor, or import it into a scratch file to run it lo
 | 654 | Maximum binary tree | [Go](daily/Binary%20Tree/654-Maximum-binary-tree.go) · [Python](daily/Binary%20Tree/654-Maximum-binary-tree.py) |
 | 701 | Insert into a binary search tree | [Go](daily/Binary%20Tree/701-Insert-into-a-binary-search-tree.go) · [Python](daily/Binary%20Tree/701-Insert-into-a-binary-search-tree.py) |
 | 1448 | Count good nodes in binary tree | [Go](daily/Binary%20Tree/1448-Count-good-nodes-in-binary-tree.go) · [Python](daily/Binary%20Tree/1448-Count-good-nodes-in-binary-tree.py) |
+
+</details>
+
+### Graph
+
+<details>
+<summary>15 problems</summary>
+
+| # | Problem | Solutions |
+|---|---|---|
+| 130 | Surrounded regions | [Go](daily/Graph/130-Surrounded-regions.go) · [Python](daily/Graph/130-Surrounded-regions.py) |
+| 133 | Clone graph | [Go](daily/Graph/133-Clone-graph.go) · [Python](daily/Graph/133-Clone-graph.py) |
+| 200 | Number of islands | [Go](daily/Graph/200-Number-of-islands.go) · [Python](daily/Graph/200-Number-of-islands.py) |
+| 286 | Walls and gates | [Go](daily/Graph/286-Walls-and-gates.go) · [Python](daily/Graph/286-Walls-and-gates.py) |
+| 323 | Number of connected components in an undirected graph | [Go](daily/Graph/323-Number-of-connected-components-in-an-undirected-graph.go) · [Python](daily/Graph/323-Number-of-connected-components-in-an-undirected-graph.py) |
+| 399 | Evaluate division | [Go](daily/Graph/399-Evaluate-division.go) · [Python](daily/Graph/399-Evaluate-division.py) |
+| 417 | Pacific atlantic water flow | [Go](daily/Graph/417-Pacific-atlantic-water-flow.go) · [Python](daily/Graph/417-Pacific-atlantic-water-flow.py) |
+| 463 | Island perimeter | [Go](daily/Graph/463-Island-perimeter.go) · [Python](daily/Graph/463-Island-perimeter.py) |
+| 695 | Max area of island | [Go](daily/Graph/695-Max-area-of-island.go) · [Python](daily/Graph/695-Max-area-of-island.py) |
+| 827 | Making a large island | [Go](daily/Graph/827-Making-a-large-island.go) · [Python](daily/Graph/827-Making-a-large-island.py) |
+| 994 | Rotting oranges | [Go](daily/Graph/994-Rotting-oranges.go) · [Python](daily/Graph/994-Rotting-oranges.py) |
+| 1020 | Number of enclaves | [Go](daily/Graph/1020-Number-of-enclaves.go) · [Python](daily/Graph/1020-Number-of-enclaves.py) |
+| 1254 | Number of closed islands | [Go](daily/Graph/1254-Number-of-closed-islands.go) · [Python](daily/Graph/1254-Number-of-closed-islands.py) |
+| 1905 | Count sub islands | [Go](daily/Graph/1905-Count-sub-islands.go) · [Python](daily/Graph/1905-Count-sub-islands.py) |
+| 1971 | Find if path exists in graph | [Go](daily/Graph/1971-Find-if-path-exists-in-graph.go) · [Python](daily/Graph/1971-Find-if-path-exists-in-graph.py) |
 
 </details>
 
