@@ -2,7 +2,7 @@
 
 A personal collection of LeetCode solutions written in **Go** and **Python**, created just for the fun of it.
 
-**170 problems**, each solved in both languages, grouped by the technique it teaches.
+**172 problems**, each solved in both languages, grouped by the technique it teaches.
 
 ## Topics Covered
 
@@ -12,7 +12,7 @@ A personal collection of LeetCode solutions written in **Go** and **Python**, cr
 | [Backtracking](#backtracking) | 12 | Subsets, permutations, combinations, grid search and partitioning. |
 | [Binary Search](#binary-search) | 32 | Classic search on sorted input plus binary search on the answer space. |
 | [Binary Tree](#binary-tree) | 29 | Traversals, recursion on subtrees, BST properties and tree construction. |
-| [Graph](#graph) | 15 | BFS/DFS on grids and adjacency lists, flood fill, connected components and multi-source traversal. |
+| [Graph](#graph) | 17 | BFS/DFS on grids and adjacency lists, flood fill, connected components and multi-source traversal. |
 | [Linked List](#linked-list) | 28 | Pointer surgery, fast/slow pointers, dummy heads and cache design. |
 | [Sliding Window](#sliding-window) | 16 | Fixed and variable windows, at-most-K counting, monotonic deques. |
 | [Stack](#stack) | 5 | Monotonic stacks, matching pairs and stack-backed data structures. |
@@ -197,7 +197,7 @@ straight into the LeetCode editor, or import it into a scratch file to run it lo
 ### Graph
 
 <details>
-<summary>15 problems</summary>
+<summary>17 problems</summary>
 
 | # | Problem | Solutions |
 |---|---|---|
@@ -210,10 +210,12 @@ straight into the LeetCode editor, or import it into a scratch file to run it lo
 | 417 | Pacific atlantic water flow | [Go](daily/Graph/417-Pacific-atlantic-water-flow.go) · [Python](daily/Graph/417-Pacific-atlantic-water-flow.py) |
 | 463 | Island perimeter | [Go](daily/Graph/463-Island-perimeter.go) · [Python](daily/Graph/463-Island-perimeter.py) |
 | 695 | Max area of island | [Go](daily/Graph/695-Max-area-of-island.go) · [Python](daily/Graph/695-Max-area-of-island.py) |
+| 785 | Is graph bipartite | [Go](daily/Graph/785-Is-graph-bipartite.go) · [Python](daily/Graph/785-Is-graph-bipartite.py) |
 | 827 | Making a large island | [Go](daily/Graph/827-Making-a-large-island.go) · [Python](daily/Graph/827-Making-a-large-island.py) |
 | 994 | Rotting oranges | [Go](daily/Graph/994-Rotting-oranges.go) · [Python](daily/Graph/994-Rotting-oranges.py) |
 | 1020 | Number of enclaves | [Go](daily/Graph/1020-Number-of-enclaves.go) · [Python](daily/Graph/1020-Number-of-enclaves.py) |
 | 1254 | Number of closed islands | [Go](daily/Graph/1254-Number-of-closed-islands.go) · [Python](daily/Graph/1254-Number-of-closed-islands.py) |
+| 1466 | Reorder routes to make all paths lead to the city zero | [Go](daily/Graph/1466-Reorder-routes-to-make-all-paths-lead-to-the-city-zero.go) · [Python](daily/Graph/1466-Reorder-routes-to-make-all-paths-lead-to-the-city-zero.py) |
 | 1905 | Count sub islands | [Go](daily/Graph/1905-Count-sub-islands.go) · [Python](daily/Graph/1905-Count-sub-islands.py) |
 | 1971 | Find if path exists in graph | [Go](daily/Graph/1971-Find-if-path-exists-in-graph.go) · [Python](daily/Graph/1971-Find-if-path-exists-in-graph.py) |
 
